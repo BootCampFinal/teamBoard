@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>팀 협업 보드</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta name="claude:search" content="팀원별 현황 카드와 한 줄 상태메시지, 칸반·목록·캘린더·타임라인 업무 보기, 대시보드, 피드를 함께 쓰는 팀 협업 보드입니다. 회의록을 붙여넣어 업무 후보를 뽑고 골라 등록할 수 있습니다.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><img class="logo" src="icon.png" alt=""><div><b>팀 협업 보드</b><small id="brandSub">일이 보이는 우리 팀</small></div></div>
+    <button class="btn primary w newtask" data-act="new-task">＋ <span>새 업무</span></button>
+    <nav id="nav"></nav>
+    <div class="proj-head"><span>프로젝트</span><button class="icon w" data-act="new-project" aria-label="프로젝트 만들기">＋</button></div>
+    <div id="projects"></div>
+    <label class="me">나는
+      <select id="meSelect"></select>
+    </label>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <input id="search" type="search" placeholder="업무 검색" aria-label="업무 검색">
+      <select id="assignee" aria-label="담당자 필터"></select>
+      <button class="btn line w meetbtn" data-act="meeting">회의록 → 업무</button>
+    </div>
+    <div id="chips" class="chips"></div>
+    <div id="notice" role="status"></div>
+    <div id="view"><p class="muted">불러오는 중…</p></div>
+  </main>
+</div>
+<nav id="tabbar" class="tabbar"></nav>
+<dialog id="overlay" class="overlay" aria-labelledby="modalTitle"><div id="modal" class="modal"></div></dialog>
+<div id="toast" class="toast" role="status" popover="manual"></div>
+<script src="app.js"></script>
+</body>
+</html>

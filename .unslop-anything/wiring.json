@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "targets": [
+    "index.html",
+    "app.js",
+    "app.css"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "index.html",
+      "file": "index.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "app.css",
+      "line": 8,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "brandSub",
+      "line": 13,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "nav",
+      "line": 15,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "projects",
+      "line": 17,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "meSelect",
+      "line": 19,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "search",
+      "line": 25,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "assignee",
+      "line": 26,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "chips",
+      "line": 29,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "notice",
+      "line": 30,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "view",
+      "line": 31,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "tabbar",
+      "line": 34,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "overlay",
+      "line": 35,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "modal",
+      "line": 35,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "toast",
+      "line": 36,
+      "file": "index.html"
+    },
+    {
+      "kind": "file",
+      "value": "app.js",
+      "file": "app.js",
+      "line": 1
+    },
+    {
+      "kind": "field",
+      "value": "text",
+      "line": 329,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "color",
+      "line": 411,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "text",
+      "line": 419,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 425,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "role",
+      "line": 426,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 432,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "desc",
+      "line": 433,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "title",
+      "line": 440,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "projectId",
+      "line": 441,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "assignee",
+      "line": 443,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "status",
+      "line": 444,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "start",
+      "line": 445,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "due",
+      "line": 446,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "priority",
+      "line": 447,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "progress",
+      "line": 448,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "desc",
+      "line": 450,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "checklist",
+      "line": 451,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "projectId",
+      "line": 457,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "title",
+      "line": 458,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "body",
+      "line": 459,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "pinned",
+      "line": 460,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "text",
+      "line": 483,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "text",
+      "line": 493,
+      "file": "app.js"
+    },
+    {
+      "kind": "field",
+      "value": "projectId",
+      "line": 500,
+      "file": "app.js"
+    },
+    {
+      "kind": "id",
+      "value": "gantt",
+      "line": 321,
+      "file": "app.js"
+    },
+    {
+      "kind": "file",
+      "value": "app.css",
+      "file": "app.css",
+      "line": 1
+    }
+  ]
+}
