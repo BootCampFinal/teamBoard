@@ -58,7 +58,7 @@ gh issue comment 이슈번호 -R BootCampFinal/teamBoard --body "상태: 로그�
 
 이번 대화에서 한 일만으로 쓰지 말고, **본인의** 오늘 작업을 아래에서 함께 확인합니다.
 
-1. 슬랙 팀 그룹 DM의 「매일 매일 한 일 모음집」 스레드에 본인이 올린 오늘 글
+1. 슬랙 팀 그룹 DM에서 그날 오간 대화 전체. 따로 올린 보고 글만 보지 말고, 대화에서 본인이 한 일을 찾아 정리합니다. 출결, 건강 같은 개인 얘기는 쓰지 않습니다.
 2. 네 레포(Docs, Backend, Frontend, teamBoard)의 본인 커밋, PR, 이슈 중 오늘 것
 3. 팀 작업 문서 https://claude.ai/artifact/XRogYGwffgQmAWdZ25V9Uo 와 팀 보드의 본인 업무
 
